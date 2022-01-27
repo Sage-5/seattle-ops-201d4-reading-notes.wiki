@@ -1,0 +1,3 @@
+Working the help desk in a IT company is kind of the interface which the public is exposed to the people part of the IT world. It requires good communication skills and a good technical back-round of the software, hardware, and networking systems. It is the ground floor when it comes to troubleshooting. It requires skill because you need to understand where the customer is coming from so you can understand what they are experiencing which will make it better it easier for you to help them and learn from them as well.
+
+The job requires troubleshooting and knowledge of when to escalate (to someone more technical) or repair the situation yourself. 
